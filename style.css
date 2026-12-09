@@ -16,61 +16,43 @@ footer{padding:30px 8%;display:flex;align-items:center;justify-content:space-bet
 
 /* NAVEGAÇÃO ENTRE AS PÁGINAS */
 .page-pagination{
-  display:grid;
-  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
-  gap:24px;
-  align-items:stretch;
-  margin:64px 0 12px;
-  padding-top:30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:28px;
+  margin:48px 0 12px;
+  padding-top:24px;
   border-top:1px solid var(--border);
 }
 .page-nav-link{
-  box-sizing:border-box;
-  width:100%;
-  min-width:0;
-  min-height:78px;
-  display:flex;
+  display:inline-flex;
   align-items:center;
-  gap:16px;
-  padding:18px 22px;
-  text-decoration:none;
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:8px;
-  transition:background .2s,border-color .2s,transform .2s;
-}
-.page-nav-link:hover{border-color:var(--cyan);transform:translateY(-2px)}
-.page-nav-previous{justify-content:flex-start;text-align:left}
-.page-nav-next{
-  justify-content:space-between;
-  text-align:right;
-  background:var(--cyan);
-  border-color:var(--cyan);
-  color:#07111a;
-}
-.page-nav-next:hover{background:#fff;border-color:#fff}
-.page-nav-link small{
-  display:block;
+  gap:8px;
+  max-width:48%;
+  padding:0;
+  margin:0;
   color:var(--cyan);
-  font-size:10px;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  text-decoration:none;
+  font-size:13px;
   line-height:1.5;
-  letter-spacing:1.5px;
-  font-weight:700;
+  transition:opacity .2s;
 }
+.page-nav-link:hover{opacity:.75}
+.page-nav-link small{display:none}
 .page-nav-link strong{
-  display:block;
-  margin-top:5px;
-  color:var(--text);
-  font-family:'Space Grotesk',sans-serif;
-  font-size:16px;
-  line-height:1.35;
+  display:inline;
+  margin:0;
+  color:var(--cyan);
+  font:inherit;
   overflow-wrap:anywhere;
 }
-.page-nav-arrow{flex:0 0 auto;color:var(--cyan);font-size:25px;line-height:1}
-.page-nav-next small{color:#24404a}
-.page-nav-next strong,.page-nav-next .page-nav-arrow{color:#07111a}
+.page-nav-arrow{flex:0 0 auto;color:var(--cyan);font-size:16px;line-height:1}
+.page-nav-previous{justify-content:flex-start;text-align:left}
+.page-nav-next{justify-content:flex-end;text-align:right}
 @media(max-width:650px){
-  .page-pagination{grid-template-columns:1fr;gap:14px;margin-top:42px;padding-top:22px}
-  .page-nav-link{min-height:70px;padding:16px 18px}
-  .page-nav-link strong{font-size:15px}
+  .page-pagination{gap:18px;margin-top:36px;padding-top:20px}
+  .page-nav-link{max-width:48%;font-size:12px}
 }
