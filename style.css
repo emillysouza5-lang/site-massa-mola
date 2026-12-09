@@ -649,3 +649,24 @@ footer p {
     gap: 10px;
   }
 }
+
+
+/* Garantir a exibição das oito opções do projeto */
+.topics-section { display: block; visibility: visible; }
+.topics-section .section-heading { display: flex; }
+.topics-section .topic-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    visibility: visible;
+}
+.topics-section .topic-card {
+    display: flex;
+    visibility: visible;
+    opacity: 1;
+}
+@media (max-width: 900px) {
+    .topics-section .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
+    .topics-section .topic-grid { grid-template-columns: 1fr; }
+}
