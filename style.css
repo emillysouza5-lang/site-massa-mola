@@ -57,3 +57,35 @@ footer{padding:30px 8%;display:flex;align-items:center;justify-content:space-bet
   .page-pagination{gap:18px;margin-top:36px;padding-top:20px}
   .page-nav-link{max-width:48%;font-size:12px}
 }
+
+
+/* CORREÇÃO DEFINITIVA: FOTOS DO EXPERIMENTO SEM CORTES */
+.photo-section .photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+.photo-section .photo-gallery .photo-card {
+  height: auto;
+  overflow: visible;
+}
+.photo-section .photo-gallery .photo-card img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center;
+}
+@media (max-width: 650px) {
+  .photo-section .photo-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .photo-section .photo-gallery .photo-card img {
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+  }
+}
