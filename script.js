@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
     const elementos = document.querySelectorAll(
         ".topic-card, .intro-preview, .formula-section, .team-member, .content-card"
