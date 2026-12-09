@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }, { threshold: 0.15 });
 
-    elementos.forEach((elemento) => observador.observe(elemento));
+   elementos.forEach((elemento) => elemento.classList.add("show"));
 
     const links = document.querySelectorAll('a[href^="#"]');
 
