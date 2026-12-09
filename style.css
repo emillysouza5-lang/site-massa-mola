@@ -107,3 +107,50 @@ footer{padding:30px 8%;display:flex;align-items:center;justify-content:space-bet
 }
 
 /* Atualizacao para solicitar nova publicacao do GitHub Pages */
+
+
+/* AJUSTE FINAL DA GALERIA: chamada acima e duas fotos completas lado a lado */
+.photo-section {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  align-items: start !important;
+  gap: 26px !important;
+}
+.photo-section .photo-text {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+.photo-section .photo-gallery {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  align-items: start !important;
+  gap: 18px !important;
+  width: 100%;
+}
+.photo-section .photo-gallery .photo-card {
+  height: auto !important;
+  min-width: 0;
+  overflow: visible !important;
+}
+.photo-section .photo-gallery .photo-card img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+/* Remove apenas as legendas abaixo das imagens. */
+.photo-section .photo-gallery .photo-card figcaption {
+  display: none !important;
+}
+@media (max-width: 650px) {
+  .photo-section .photo-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  .photo-section .photo-gallery .photo-card {
+    padding: 6px;
+  }
+}
