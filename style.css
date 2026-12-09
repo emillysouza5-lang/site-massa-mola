@@ -531,25 +531,60 @@ footer p {
     }
 
     .hero {
-        padding: 140px 22px 65px;
-        grid-template-columns: 1fr;
-        text-align: center;
+        min-height: 680px;
+        padding: 125px 22px 55px;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 14px;
+        text-align: left;
     }
 
     .hero h1 {
-        font-size: 48px;
+        font-size: clamp(27px, 6vw, 48px);
+        letter-spacing: -1.5px;
+    }
+
+    .hero-text > p {
+        font-size: 13px;
+    }
+
+    .hero-button {
+        gap: 10px;
+        padding: 12px;
+        font-size: 9px;
     }
 
     .hero-meta {
-        justify-content: center;
+        justify-content: flex-start;
         flex-wrap: wrap;
-        margin-top: 35px;
+        gap: 8px;
+        margin-top: 28px;
+        font-size: 8px;
     }
 
     .spring-scene {
         width: 100%;
-        max-width: 440px;
-        justify-self: center;
+        height: 340px;
+        max-width: none;
+        justify-self: stretch;
+    }
+
+    .spring-support {
+        left: 12%;
+        width: 65%;
+    }
+
+    .spring-moving {
+        left: 25%;
+    }
+
+    .spring-ruler {
+        right: 8%;
+    }
+
+    .spring-caption {
+        left: 10px;
+        font-size: 7px;
+        letter-spacing: 1px;
     }
 
     .intro-section,
