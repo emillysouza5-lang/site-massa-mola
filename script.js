@@ -1,32 +1,21 @@
 
 document.addEventListener("DOMContentLoaded", () => {
-    const elementos = document.querySelectorAll(
-        ".topic-card, .intro-preview, .formula-section, .team-member, .content-card"
-    );
+    const elementos = document.querySelectorAll(".reveal");
 
-    const observador = new IntersectionObserver((entradas) => {
-        entradas.forEach((entrada) => {
-            if (entrada.isIntersecting) {
-                entrada.target.classList.add("show");
-                observador.unobserve(entrada.target);
-            }
-        });
-    }, { threshold: 0.15 });
+    if ("IntersectionObserver" in window) {
+        const observador = new IntersectionObserver((entradas) => {
+            entradas.forEach((entrada) => {
+                if (entrada.isIntersecting) {
+                    entrada.target.classList.add("show");
+                    observador.unobserve(entrada.target);
+                }
+            });
+        }, { threshold: 0.10 });
 
-   elementos.forEach((elemento) => elemento.classList.add("show"));
-
-    const links = document.querySelectorAll('a[href^="#"]');
-
-    links.forEach((link) => {
-        link.addEventListener("click", (evento) => {
-            const destino = document.querySelector(link.getAttribute("href"));
-
-            if (destino) {
-                evento.preventDefault();
-                destino.scrollIntoView({ behavior: "smooth" });
-            }
-        });
-    });
+        elementos.forEach((elemento) => observador.observe(elemento));
+    } else {
+        elementos.forEach((elemento) => elemento.classList.add("show"));
+    }
 
     const titulo = document.querySelector(".hero h1");
 
