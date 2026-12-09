@@ -661,3 +661,32 @@ footer p {
     gap: 10px;
   }
 }
+
+
+/* CENTRALIZAÇÃO DOS TÍTULOS DAS SEÇÕES FOTOGRÁFICAS */
+.photo-section .photo-text {
+    width: 100%;
+    text-align: center;
+}
+.photo-section .photo-text p {
+    margin-left: auto;
+    margin-right: auto;
+}
+.team-section .section-heading {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: end;
+}
+.team-section .section-heading > div {
+    grid-column: 2;
+    text-align: center;
+}
+.team-section .section-heading .section-number {
+    grid-column: 3;
+    justify-self: end;
+}
+@media (max-width: 650px) {
+    .team-section .section-heading {
+        grid-template-columns: 1fr auto 1fr;
+    }
+}
