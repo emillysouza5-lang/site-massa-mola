@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Gráficos | Pêndulo Simples</title>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">PÊNDULO</a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="dados.html">Dados</a>
+      <a href="graficos.html">Gráficos</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <a class="back-button" href="index.html">← Voltar</a>
+
+    <div class="page-header">
+      <span class="tag">06 • GRÁFICOS</span>
+      <h1>Análise Gráfica</h1>
+      <p>Interpretação dos dados obtidos no experimento.</p>
+    </div>
+
+    <!-- FIGURA 1: T x L -->
+    <section class="content-card">
+      <h2>Figura 1</h2>
+      <figure class="report-figure">
+        <img
+          alt="Figura 1 — T em função de L."
+          loading="lazy"
+          src="grafico_1_final.jpeg"
+          style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:12px"
+        />
+        <figcaption>Figura 1 — T × L (T em função de L). O período cresce com o comprimento.</figcaption>
+      </figure>
+      <p>Modelo: T = 2π√(L/g). O aumento não linear é compatível com T proporcional à raiz quadrada de L.</p>
+    </section>
+
+    <!-- FIGURA 2: T² x L -->
+    <section class="content-card">
+      <h2>Figura 2</h2>
+      <figure class="report-figure">
+        <img
+          alt="Figura 2 — T² em função de L, com ajuste linear e barras de incerteza."
+          loading="lazy"
+          src="grafico_comprimento_novo.png"
+          style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:12px"
+        />
+        <figcaption>Figura 2 — T² (s²) × L (m), com ajuste linear.</figcaption>
+      </figure>
+      <p>Equação do ajuste: T² = 4,0284L + 0,0156. Coeficiente de determinação R² = 0,9845. A aceleração da gravidade indicada no gráfico é aproximadamente 9,8 m/s².</p>
+    </section>
+
+    <!-- FIGURA 3: SEM ALTERAÇÕES -->
+    <section class="content-card">
+      <h2>Figura 3</h2>
+      <figure class="report-figure">
+        <img
+          alt="Figura 3 — Variação do período com o ângulo; barras representam o desvio-padrão das três repetições, não a incerteza total."
+          loading="lazy"
+          src="grafico_3.png"
+          style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:12px"
+        />
+        <figcaption>Figura 3 — Variação do período com o ângulo; barras representam o desvio-padrão das três repetições, não a incerteza total.</figcaption>
+      </figure>
+      <p></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
