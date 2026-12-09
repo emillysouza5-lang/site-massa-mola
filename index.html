@@ -1,169 +1,72 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sistema Massa-Mola | IFMS</title>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header class="navbar">
-    <a class="logo" href="index.html">MASSA<span>·</span>MOLA</a>
-    <nav>
-        <a href="#inicio">Início</a>
-        <a href="#sobre">Experimento</a>
-        <a href="#conteudo">Conteúdo</a>
-        <a href="#equipe">Equipe</a>
-    </nav>
+  <a class="logo" href="index.html">MASSA<span>·</span>MOLA</a>
+  <nav><a href="#inicio">Início</a><a href="#sobre">Experimento</a><a href="#conteudo">Conteúdo</a><a href="#equipe">Equipe</a></nav>
 </header>
-
 <main>
 <section class="hero" id="inicio">
-    <div class="hero-text">
-        <span class="eyebrow">IFMS · PROJETO EXPERIMENTAL DE FÍSICA · 2026</span>
-        <h1>O MOVIMENTO<br>EM <span>OSCILAÇÃO.</span></h1>
-        <p>Um estudo experimental do sistema massa-mola e das leis físicas que explicam seu movimento.</p>
-        <a class="hero-button" href="#conteudo">EXPLORAR PROJETO <span>↗</span></a>
-        <div class="hero-meta">
-            <span>TRÊS LAGOAS — MS</span>
-            <span>CURSO DE INFORMÁTICA</span>
-        </div>
-    </div>
-
-    <div class="spring-scene">
-        <div class="scene-label">01 / SISTEMA OSCILATÓRIO</div>
-        <div class="spring-support"></div>
-        <div class="spring-ruler">
-            <span>0</span><span>1</span><span>2</span>
-            <span>3</span><span>4</span><span>5</span>
-            <span>6</span><span>7</span><span>8</span>
-        </div>
-        <div class="spring-moving">
-            <div class="spring-coil"></div>
-            <div class="spring-weight">m</div>
-        </div>
-        <div class="spring-caption">MASSA + MOLA</div>
-    </div>
+  <div class="hero-text">
+    <span class="eyebrow">IFMS · PROJETO EXPERIMENTAL DE FÍSICA · 2026</span>
+    <h1>O MOVIMENTO<br>EM <span>OSCILAÇÃO.</span></h1>
+    <p>Um estudo experimental do sistema massa-mola e das leis físicas que explicam seu movimento.</p>
+    <a class="hero-button" href="#conteudo">EXPLORAR PROJETO <span>↗</span></a>
+    <div class="hero-meta"><span>TRÊS LAGOAS — MS</span><span>CURSO DE INFORMÁTICA</span></div>
+  </div>
+  <div class="spring-scene" aria-label="Animação ilustrativa de uma massa presa a uma mola">
+    <div class="scene-label">01 / SISTEMA OSCILATÓRIO</div>
+    <div class="spring-support"></div>
+    <div class="spring-ruler"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+    <div class="spring-moving"><div class="spring-coil"></div><div class="spring-weight">m</div></div>
+    <div class="spring-caption">MASSA + MOLA · ANIMAÇÃO ILUSTRATIVA</div>
+  </div>
 </section>
-
 <section class="intro-section" id="sobre">
-    <div class="intro-heading">
-        <span class="eyebrow">SOBRE O PROJETO</span>
-        <h2>Entendendo a<br><span>física do movimento.</span></h2>
-    </div>
-    <div class="intro-content">
-        <p>O sistema massa-mola é formado por um corpo preso a uma mola. Quando deslocado de sua posição de equilíbrio, o conjunto passa a realizar oscilações.</p>
-        <p>Neste projeto, investigamos experimentalmente o comportamento desse movimento e a influência de diferentes fatores sobre seu período.</p>
-        <div class="intro-line"></div>
-        <span class="small-note">OBSERVAR · MEDIR · ANALISAR</span>
-    </div>
+  <div class="intro-heading"><span class="eyebrow">SOBRE O PROJETO</span><h2>Entendendo a<br><span>física do movimento.</span></h2></div>
+  <div class="intro-content">
+    <p>O sistema massa-mola é formado por um corpo de massa m preso a uma mola de constante elástica k. Quando o corpo é deslocado da posição de equilíbrio e solto, a força elástica restauradora provoca oscilações.</p>
+    <p>Neste projeto, investigamos como a massa suspensa, a rigidez da mola e a amplitude inicial influenciam o período de oscilação.</p>
+    <div class="intro-line"></div><span class="small-note">OBSERVAR · MEDIR · ANALISAR</span>
+  </div>
 </section>
-
 <section class="formula-section">
-    <div>
-        <span class="eyebrow">BASE TEÓRICA</span>
-        <h2>As equações<br>do experimento.</h2>
-    </div>
-    <div class="formula-list">
-        <div class="formula-item">
-            <span>LEI DE HOOKE</span>
-            <strong>F = −k · x</strong>
-        </div>
-        <div class="formula-item">
-            <span>PERÍODO DE OSCILAÇÃO</span>
-            <strong>T = 2π √(m/k)</strong>
-        </div>
-    </div>
+  <div><span class="eyebrow">BASE TEÓRICA</span><h2>As equações<br>do experimento.</h2></div>
+  <div class="formula-list">
+    <div class="formula-item"><span>LEI DE HOOKE</span><strong>F = −k · x</strong></div>
+    <div class="formula-item"><span>PERÍODO DO MHS</span><strong>T = 2π √(m/k)</strong></div>
+    <div class="formula-item"><span>FREQUÊNCIA ANGULAR</span><strong>ω = √(k/m)</strong></div>
+  </div>
 </section>
-
 <section class="topics-section" id="conteudo">
-    <div class="section-heading">
-        <div>
-            <span class="eyebrow">NAVEGUE PELO PROJETO</span>
-            <h2>Explore cada etapa.</h2>
-        </div>
-        <span class="section-number">01 — 08</span>
-    </div>
-
-    <div class="topic-grid">
-        <a class="topic-card" href="introducao.html">
-            <span class="card-number">01</span>
-            <div><h3>Introdução</h3><p>Apresentação e objetivos do experimento.</p></div>
-            <span class="card-arrow">↗</span>
-        </a>
-        <a class="topic-card" href="teoria.html">
-            <span class="card-number">02</span>
-            <div><h3>Fundamentação teórica</h3><p>Conceitos físicos e fórmulas.</p></div>
-            <span class="card-arrow">↗</span>
-        </a>
-        <a class="topic-card" href="materiais.html">
-            <span class="card-number">03</span>
-            <div><h3>Materiais</h3><p>Equipamentos e montagem experimental.</p></div>
-            <span class="card-arrow">↗</span>
-        </a>
-        <a class="topic-card" href="procedimento.html">
-            <span class="card-number">04</span>
-            <div><h3>Procedimento</h3><p>Etapas e métodos utilizados.</p></div>
-            <span class="card-arrow">↗</span>
-        </a>
-        <a class="topic-card" href="dados.html">
-            <span class="card-number">05</span>
-            <div><h3>Dados experimentais</h3><p>Tabelas e medições realizadas.</p></div>
-            <span class="card-arrow">↗</span>
-        </a>
-        <a class="topic-card" href="graficos.html">
-            <span class="card-number">06</span>
-            <div><h3>Gráficos</h3><p>Representação dos resultados.</p></div>
-            <span class="card-arrow">↗</span>
-        </a>
-        <a class="topic-card" href="resultados.html">
-            <span class="card-number">07</span>
-            <div><h3>Resultados</h3><p>Análise dos dados obtidos.</p></div>
-            <span class="card-arrow">↗</span>
-        </a>
-        <a class="topic-card" href="conclusao.html">
-            <span class="card-number">08</span>
-            <div><h3>Conclusão</h3><p>Considerações finais do projeto.</p></div>
-            <span class="card-arrow">↗</span>
-        </a>
-    </div>
+  <div class="section-heading"><div><span class="eyebrow">NAVEGUE PELO PROJETO</span><h2>Explore cada etapa.</h2></div><span class="section-number">01 — 08</span></div>
+  <div class="topic-grid">
+    <a class="topic-card" href="introducao.html"><span class="card-number">01</span><div><h3>Introdução</h3><p>Pergunta de pesquisa, hipóteses e objetivos.</p></div><span class="card-arrow">↗</span></a>
+    <a class="topic-card" href="teoria.html"><span class="card-number">02</span><div><h3>Fundamentação teórica</h3><p>Conceitos físicos e equações do MHS.</p></div><span class="card-arrow">↗</span></a>
+    <a class="topic-card" href="materiais.html"><span class="card-number">03</span><div><h3>Materiais</h3><p>Equipamentos e montagem experimental.</p></div><span class="card-arrow">↗</span></a>
+    <a class="topic-card" href="procedimento.html"><span class="card-number">04</span><div><h3>Procedimento</h3><p>Etapas e métodos utilizados.</p></div><span class="card-arrow">↗</span></a>
+    <a class="topic-card" href="dados.html"><span class="card-number">05</span><div><h3>Dados experimentais</h3><p>Tabelas de medições e cálculos.</p></div><span class="card-arrow">↗</span></a>
+    <a class="topic-card" href="graficos.html"><span class="card-number">06</span><div><h3>Gráficos</h3><p>Representação das cinco relações pedidas.</p></div><span class="card-arrow">↗</span></a>
+    <a class="topic-card" href="resultados.html"><span class="card-number">07</span><div><h3>Resultados</h3><p>Análise e discussão dos resultados.</p></div><span class="card-arrow">↗</span></a>
+    <a class="topic-card" href="conclusao.html"><span class="card-number">08</span><div><h3>Conclusão</h3><p>Respostas às hipóteses e considerações finais.</p></div><span class="card-arrow">↗</span></a>
+  </div>
 </section>
-
 <section class="photo-section">
-    <div class="photo-text">
-        <span class="eyebrow">NA PRÁTICA</span>
-        <h2>Da teoria<br>ao experimento.</h2>
-        <p>Uma investigação realizada por meio de observações e medições do sistema massa-mola.</p>
-    </div>
-    <img src="Imagem do WhatsApp 2026-12-08 às 18:16:37.jpeg" alt="Montagem do experimento massa-mola">
+  <div class="photo-text"><span class="eyebrow">NA PRÁTICA</span><h2>Da teoria<br>ao experimento.</h2><p>Registro fotográfico da montagem utilizada pelo grupo.</p></div>
+  <img src="Imagem do WhatsApp 2026-12-08 às 18:16:37.jpeg" alt="Montagem do experimento massa-mola">
 </section>
-
 <section class="team-section" id="equipe">
-    <div class="section-heading">
-        <div>
-            <span class="eyebrow">QUEM FEZ ACONTECER</span>
-            <h2>Nossa equipe.</h2>
-        </div>
-        <span class="section-number">IFMS · 2026</span>
-    </div>
-
-    <img class="team-photo" src="Imagem do WhatsApp 2026-12-08 às 18:16:37 (2).jpeg" alt="Equipe do projeto">
-
-    <div class="team-grid">
-        <div>ANNA BEATRIZ DOS SANTOS BELCHIOR</div>
-        <div>EMILLY KAROLAYNE MOREIRA DE SOUZA</div>
-        <div>ISABELE PRADO SOUZA</div>
-    </div>
+  <div class="section-heading"><div><span class="eyebrow">QUEM FEZ ACONTECER</span><h2>Nossa equipe.</h2></div><span class="section-number">IFMS · 2026</span></div>
+  <img class="team-photo" src="Imagem do WhatsApp 2026-12-08 às 18:16:37 (2).jpeg" alt="Equipe do projeto">
+  <div class="team-grid"><div>ANNA BEATRIZ DOS SANTOS BELCHIOR</div><div>EMILLY KAROLAYNE MOREIRA DE SOUZA</div><div>ISABELE PRADO SOUZA</div></div>
 </section>
 </main>
-
-<footer>
-    <a class="logo" href="#inicio">MASSA<span>·</span>MOLA</a>
-    <p>Projeto Experimental de Física · IFMS Três Lagoas · 2026</p>
-</footer>
-
+<footer><a class="logo" href="#inicio">MASSA<span>·</span>MOLA</a><p>Projeto Experimental de Física · IFMS Três Lagoas · 2026</p></footer>
 <script src="script.js"></script>
-</body>
-</html>
+</body></html>

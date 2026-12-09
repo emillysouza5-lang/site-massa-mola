@@ -1,0 +1,12 @@
+SITE MASSA-MOLA — IFMS 2026
+
+1. Extraia este ZIP.
+2. No repositório site-massa-mola do GitHub, substitua os arquivos HTML/CSS/JS pelos arquivos desta pasta.
+3. Preserve e envie também as duas imagens que já aparecem no index.html:
+   - Imagem do WhatsApp 2026-12-08 às 18:16:37.jpeg
+   - Imagem do WhatsApp 2026-12-08 às 18:16:37 (2).jpeg
+   Se os nomes reais no repositório forem diferentes, ajuste os dois atributos src do index.html.
+4. Faça commit e aguarde o GitHub Pages atualizar.
+
+IMPORTANTE SOBRE OS DADOS:
+O roteiro PDF apresenta as tabelas de coleta em branco. Por isso, dados.html contém campos vazios e graficos.html contém espaços reservados para os cinco gráficos. Não foram inventados valores. Depois de inserir as medições reais do grupo, complete as tabelas, gráficos, resultados e conclusão.
