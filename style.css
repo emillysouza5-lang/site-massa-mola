@@ -730,3 +730,41 @@ footer p {
     grid-row: 2 !important;
   }
 }
+
+
+/* GRADE DAS ETAPAS — cartões lado a lado */
+#conteudo .topic-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+#conteudo .topic-card {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 190px !important;
+  padding: 22px !important;
+}
+#conteudo .section-heading {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto 40px !important;
+}
+@media (max-width: 1000px) {
+  #conteudo .topic-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 600px) {
+  #conteudo .topic-grid {
+    grid-template-columns: 1fr !important;
+  }
+  #conteudo .topic-card {
+    min-height: 160px !important;
+  }
+}
