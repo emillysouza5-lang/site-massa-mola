@@ -284,3 +284,149 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+/* AJUSTES DO DESTAQUE PRINCIPAL */
+.hero {
+    min-height: 90vh;
+    padding: 120px 7% 70px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero h1 {
+    letter-spacing: 2px;
+    margin: 20px 0;
+}
+
+.hero-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 25px;
+    color: #00e5ff;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* MOLA HELICOIDAL */
+.spring-scene {
+    width: 420px;
+    height: 450px;
+    flex-shrink: 0;
+    box-shadow: 0 0 35px #00e5ff12;
+}
+
+.spring-support {
+    width: 210px;
+    left: 75px;
+}
+
+.spring-moving {
+    left: 115px;
+    width: 70px;
+    height: 280px;
+    transform-origin: top center;
+}
+
+.spring-coil {
+    width: 38px;
+    height: 185px;
+    border: none;
+    background:
+        repeating-linear-gradient(
+            135deg,
+            transparent 0px,
+            transparent 5px,
+            #00e5ff 6px,
+            #00e5ff 9px,
+            transparent 10px,
+            transparent 14px
+        );
+    filter: drop-shadow(0 0 4px #00e5ff);
+}
+
+.spring-weight {
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes spring-bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(42px);
+    }
+}
+
+/* SEÇÕES MAIS ORGANIZADAS */
+.intro-preview,
+.formula-section,
+.topics-section,
+.team-section {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 80px 25px;
+}
+
+.intro-preview img {
+    width: 100%;
+    max-height: 330px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 1px solid #18384e;
+}
+
+.formula-section {
+    text-align: center;
+    background: #091525;
+    border-radius: 18px;
+}
+
+.formula {
+    display: inline-block;
+    padding: 18px 35px;
+    margin: 15px;
+    border: 1px solid #00e5ff55;
+    border-radius: 12px;
+    color: #00e5ff;
+    background: #0b1b2b;
+    font-size: 24px;
+}
+
+.topic-card {
+    min-height: 175px;
+}
+
+.team-section {
+    text-align: center;
+}
+
+@media (max-width: 800px) {
+    .hero {
+        padding: 120px 20px 50px;
+    }
+
+    .spring-scene {
+        width: min(420px, 100%);
+    }
+
+    .hero-info {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 500px) {
+    .spring-scene {
+        height: 400px;
+    }
+
+    .formula {
+        font-size: 19px;
+        padding: 15px 20px;
+    }
+}
