@@ -23,3 +23,10 @@ footer{padding:30px 8%;display:flex;align-items:center;justify-content:space-bet
 .page-nav-link strong{display:block;margin-top:3px;color:var(--text);font-family:'Space Grotesk',sans-serif;font-size:15px}
 .page-nav-arrow{color:var(--cyan);font-size:25px;line-height:1}
 @media(max-width:520px){.page-pagination{gap:10px}.page-nav-link{padding:13px 10px;gap:8px}.page-nav-link strong{font-size:12px}.page-nav-link small{font-size:8px}.page-nav-arrow{font-size:20px}}
+
+/* BOTÃO PRINCIPAL PARA AVANÇAR */
+.page-nav-next{background:var(--cyan);border-color:var(--cyan);color:#07111a}
+.page-nav-next small{color:#24404a}
+.page-nav-next strong{color:#07111a}
+.page-nav-next .page-nav-arrow{color:#07111a}
+.page-nav-next:hover{background:#fff;border-color:#fff}
