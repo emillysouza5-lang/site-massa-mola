@@ -209,25 +209,39 @@ a { color: inherit; }
 
 .spring-coil {
     display: block;
-    width: 76px;
-    height: 180px;
+    width: 86px;
+    height: 190px;
+    flex: 0 0 190px;
     overflow: visible;
-    filter: drop-shadow(0 0 5px #69d9e866);
+    filter: drop-shadow(0 0 3px #69d9e855);
 }
 
 .spring-weight {
-    width: 66px;
-    height: 55px;
+    position: relative;
+    width: 34px;
+    height: 31px;
+    margin-top: -7px;
     display: grid;
     place-items: center;
-    background: linear-gradient(135deg, #a78bfa, #6650a7);
-    border: 1px solid #d2c3ff;
-    border-radius: 5px;
-    color: white;
+    background: linear-gradient(90deg, #667780 0%, #e2e8ec 24%, #9daab3 52%, #596773 100%);
+    border: 1px solid #d4e0e6;
+    border-radius: 5px 5px 8px 8px;
+    color: #26343b;
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 23px;
+    font-size: 12px;
     font-weight: 700;
-    box-shadow: 0 8px 25px #0005;
+    box-shadow: 0 5px 12px #0007;
+}
+.spring-weight::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: 11px;
+    width: 10px;
+    height: 7px;
+    border: 2px solid #c2d0d8;
+    border-bottom: 0;
+    border-radius: 8px 8px 0 0;
 }
 
 .spring-caption {
